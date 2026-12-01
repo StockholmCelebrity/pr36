@@ -1,0 +1,6 @@
+@pr36_HostAddress = http://localhost:5228
+
+GET {{pr36_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
